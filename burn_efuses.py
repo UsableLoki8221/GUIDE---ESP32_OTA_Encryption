@@ -757,7 +757,7 @@ def main():
     ######################## update here if adding more keys keys and settings
 
     if BURN_OTA_ENCRYPTION and not BURN_FLASH_ENCRYPTION and (FLASH_BIT_TO_BURN != "0b111"):
-      print(f"\n{ORANGE}CAUTION: IT IS STRONGLY SUGGESTED TO USE FLASH ENCRYPTION SET TO RELEASE ('0b111') IF YOU USE OTA UPDATES, OTHERWISE SOMEONE MAY TAKE YOUR PHYSICAL DEVICE AND REFLASH IT SO THAT THAT THEY CAN ALLOW EXTRACTION OF DOWNLOADED UNENCRYPTED FIRMWARE")
+      print(f"\n{ORANGE}CAUTION: IT IS STRONGLY SUGGESTED TO USE FLASH ENCRYPTION SET TO RELEASE ('0b111') IF YOU USE OTA UPDATES, OTHERWISE SOMEONE MAY TAKE YOUR PHYSICAL DEVICE AND REFLASH IT SO THAT THEY CAN ALLOW EXTRACTION OF DOWNLOADED UNENCRYPTED FIRMWARE{RESET}")
   
     # Confirm---------------------------------------------- 
     # I preferred this because espressif's burn command has you manually type BURN before actually executing the command (and its invisible so you don't know if you typo'd)
