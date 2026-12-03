@@ -48,10 +48,10 @@ OTA_ENCRYPTION_KEY_SLOT = 1 # BLOCK_KEY1 (BLOCK5) ASSIGNED FOR OTA ENCRYPTION KE
                                     # Nice for letting makers mod your board if you want to give 
                                     # them that freedom (do it ;) )
 
-FLASH_BIT_TO_BURN = "0b011"        # undo flash encryption: this is a one-time fallback to allow 
+#FLASH_BIT_TO_BURN = "0b011"        # undo flash encryption: this is a one-time fallback to allow 
                                     # a device to be flashed with plain text code once again
 
-#FLASH_BIT_TO_BURN = "0b111"         # "Release" mode- PERMANENT; CANNOT BE UNDONE.  Permantly set to flash encryption.
+FLASH_BIT_TO_BURN = "0b111"         # "Release" mode- PERMANENT; CANNOT BE UNDONE.  Permantly set to flash encryption.
 SET_TO_TRUE_RELEASE_MODE = True    # Setting the bit to 0b111 isn't true release, to be truly release additional fuses, look at code to see
                                     # True release mode may disable serial monitor communication, again this is permanent
                                     #
